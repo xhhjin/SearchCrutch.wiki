@@ -1,3 +1,3 @@
 Welcome to the SearchCrutch wiki!
 
-Privacy-policy: 
+Privacy-policy: [https://github.com/xhhjin/SearchCrutch/wiki/Privacy-policy](https://github.com/xhhjin/SearchCrutch/wiki/Privacy-policy)
